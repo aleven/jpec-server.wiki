@@ -1,8 +1,13 @@
 
-## Configurazione
-* PEC_ATTACH_STORE_FOLDER
-* PEC_EML_STORE_FOLDER
-* PEC_MAILBOXES_FOLDER
+## Configurazione Generale
+* PEC_MAILBOXES_FOLDER (valore di default ./WEB-INF/)
+* PEC_ATTACH_STORE_FOLDER (valore di default ./WEB-INF/allegati)
+* PEC_EML_STORE_FOLDER (valore di default ./WEB-INF/eml)
+* PEC_FOLDER_IN (valore di default IN)
+* PEC_FOLDER_OUT (valore di default OUT)
+
+## Protocollo
+* PEC_PROTOCOLLO_IMPL
 
 ## Notifiche
 Configurazioni Necessarie per Abilitare l'Invio delle Notifiche:
