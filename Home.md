@@ -23,16 +23,11 @@ Obbligatori:
 Opzionali:
 * PEC_NOTIFICHE_SMTP_SSL
 
-⋅*indica se il server smtp necessita di connessione ssl
+ indica se il server smtp necessita di connessione ssl
 * PEC_NOTIFICHE_SMTP_SSLNOCHECK
 
-⋅⋅⋅indica se considerare il certificato SSL del server come attendibile (utile in caso di certificati self-signed)
+ indica se considerare il certificato SSL del server come attendibile (utile in caso di certificati self-signed)
 * PEC_NOTIFICHE_SENDER_NAME
 
-⋅⋅⋅specifica il nome visualizzato del mittente
+ specifica il nome visualizzato del mittente
 
-4. And another item.
-
-⋅⋅⋅You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
-
-⋅⋅⋅To 
