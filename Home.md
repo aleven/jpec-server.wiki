@@ -23,7 +23,7 @@ Obbligatori:
 Opzionali:
 * PEC_NOTIFICHE_SMTP_SSL
 
-⋅⋅⋅indica se il server smtp necessita di connessione ssl
+⋅*indica se il server smtp necessita di connessione ssl
 * PEC_NOTIFICHE_SMTP_SSLNOCHECK
 
 ⋅⋅⋅indica se considerare il certificato SSL del server come attendibile (utile in caso di certificati self-signed)
