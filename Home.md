@@ -17,14 +17,14 @@ Obbligatori:
 * PEC_NOTIFICHE_SMTP_PORT
 * PEC_NOTIFICHE_SMTP_USERNAME
 * PEC_NOTIFICHE_SMTP_PASSWORD
-
 * PEC_NOTIFICA_INVIO_DESTINATARI
 * PEC_NOTIFICHE_SENDER_EMAIL
 
 Opzionali:
-
 * PEC_NOTIFICHE_SMTP_SSL
+indica se il server smtp necessita di connessione ssl
 * PEC_NOTIFICHE_SMTP_SSLNOCHECK
-
+indica se considerare il certificato SSL del server come attendibile (utile in caso di certificati self-signed)
 * PEC_NOTIFICHE_SENDER_NAME
+specifica il nome visualizzato del mittente
 
