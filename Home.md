@@ -13,6 +13,7 @@
 Configurazioni Necessarie per Abilitare l'Invio delle Notifiche:
 Obbligatori:
 * PEC_ENABLE_NOTITY_SEND
+ abilita invio delle notifiche (se non abilitato, anche se 
 * PEC_NOTIFICHE_SMTP_SERVER
 * PEC_NOTIFICHE_SMTP_PORT
 * PEC_NOTIFICHE_SMTP_USERNAME
