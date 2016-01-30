@@ -11,7 +11,6 @@
 
 ## Notifiche
 Configurazioni Necessarie per Abilitare l'Invio delle Notifiche:
-Obbligatori:
 * PEC_ENABLE_NOTITY_SEND: [true/false] abilita invio delle notifiche (se non abilitato, anche se ci sono notifiche da inviare non vengono inviate.
 * PEC_NOTIFICHE_SMTP_SERVER: [String] smtp server da utilizzare per le notifiche
 * PEC_NOTIFICHE_SMTP_PORT: [int] porta server smtp
