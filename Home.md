@@ -1,2 +1,2 @@
-1. Guida Installazione
-1. Configurazioni Necessarie
+1. [Guida Installazione](URL_to_wiki)
+1. [Configurazioni Necessarie]()
