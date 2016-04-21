@@ -24,7 +24,7 @@
 ## Integrazione GDA
 ### Servizi Protocollo e Documentale
 * IP del server per i servizi (da configurare negli opportuni connettori java) (**)
-username e password per effettuare le richieste REST ai servizi (**)
+* username e password per effettuare le richieste REST ai servizi (**)
 
 (**) configurare nel codice java per progetto https://bitbucket.org/comunerivadelgarda/gdapec-protocollo-client
 
