@@ -17,18 +17,20 @@
 * cartalla di lavoro in scrittura per poter salvare allegati\eml che vengono elaborati dal sistema
 
 ### Base Dati
-* Dati Accesso Postgres o MySQL (username, password, ip del server) *
-** configurare context.xml del .war
+* Dati Accesso Postgres o MySQL (username, password, ip del server) (*)
+
+(*) configurare context.xml del .war
 
 ## Integrazione GDA
 ### Servizi Protocollo e Documentale
-* IP del server per i servizi (da configurare negli opportuni connettori java) **
-username e password per effettuare le richieste REST ai servizi **
+* IP del server per i servizi (da configurare negli opportuni connettori java) (**)
+username e password per effettuare le richieste REST ai servizi (**)
 
-** configurare nel codice java per progetto https://bitbucket.org/comunerivadelgarda/gdapec-protocollo-client
+(**) configurare nel codice java per progetto https://bitbucket.org/comunerivadelgarda/gdapec-protocollo-client
+
 ### Dati Mailbox
-id dell’ufficio (SPORTELLO Protocollo == Attribuzione)
-id dell’ufficio (ID UFFICIO passato == Destinatario)
+* id dell’ufficio (SPORTELLO Protocollo == Attribuzione)
+* id dell’ufficio (ID UFFICIO passato == Destinatario)
 
 ## Configurazione Base del Programma
 fare riferimento alla wiki online https://github.com/mattocchi/jpec-server/wiki/Configurazioni-Necessarie
